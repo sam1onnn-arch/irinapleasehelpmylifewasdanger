@@ -20,6 +20,7 @@
   --size-h2: clamp(2.05rem, 3.2vw, 2.6rem);
   --size-h3: clamp(1.25rem, 1.6vw, 1.5rem);
   --display-font: "Caveat", "Segoe Print", cursive;
+  --body-font: "Nunito", "Segoe UI", Arial, sans-serif;
   --container: 1180px;
 }
 
@@ -36,7 +37,7 @@ body {
   overflow-x: clip;
   background: var(--paper);
   color: var(--text);
-  font-family: "Segoe UI", Arial, sans-serif;
+  font-family: var(--body-font);
   font-size: var(--size-body);
   line-height: 1.65;
   text-rendering: optimizeLegibility;
@@ -83,7 +84,7 @@ h3 {
 
 p {
   margin: 0;
-  font-family: var(--display-font);
+  font-family: var(--body-font);
   font-size: var(--size-paragraph);
   font-weight: 500;
   line-height: 1.45;
@@ -380,6 +381,10 @@ textarea {
   border-top: 0;
 }
 
+.advantages-section .section-heading {
+  align-items: start;
+}
+
 .beige-section {
   background: #eee1d2;
 }
@@ -394,7 +399,7 @@ textarea {
   display: flex;
   min-height: 250px;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: flex-start;
   padding: clamp(26px, 3vw, 38px);
   border: 1px solid rgba(40, 58, 51, .1);
   border-radius: var(--radius-lg);
@@ -522,7 +527,7 @@ textarea {
 
 .price strong {
   color: var(--heading);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--body-font);
   font-size: clamp(1.55rem, 2vw, 1.9rem);
   font-weight: 500;
 }
@@ -733,7 +738,7 @@ textarea {
 }
 
 .textile-options strong {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--body-font);
   font-size: 1.08rem;
   font-weight: 500;
 }
@@ -795,7 +800,7 @@ textarea {
 
 .about-lead {
   color: var(--heading);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--body-font);
   font-size: clamp(1.3rem, 2vw, 1.65rem);
   line-height: 1.45;
 }
@@ -886,7 +891,7 @@ textarea {
   position: relative;
   padding: 24px 48px 24px 0;
   color: var(--heading);
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--body-font);
   font-size: 1.16rem;
   cursor: pointer;
   list-style: none;
@@ -902,7 +907,7 @@ textarea {
   right: 0;
   color: var(--rose-deep);
   content: "+";
-  font-family: "Segoe UI", Arial, sans-serif;
+  font-family: var(--body-font);
   font-size: 1.5rem;
   font-weight: 300;
 }
